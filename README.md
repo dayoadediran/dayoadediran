@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Adedayo Adediran
 
-<!--
-**dayoadediran/dayoadediran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in risk strategy and analytics at a large financial institution, focused on fraud and credit risk in digital money movement. My work sits between data science, decision strategy, and the product and technology teams that put rules and models into production.
 
-Here are some ideas to get you started:
+What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Fraud and credit risk strategy: rules, scores, limits, thresholds, and step-up authentication
+Hands-on analysis in SQL and Python, including machine learning (XGBoost, decision trees, clustering)
+Measuring what a strategy is worth: losses avoided, customer impact, and review workload
+Personal projects (public data)
+Project	What it shows
+Fintech Credit Risk Portfolio	Probability of default, lifetime expected loss, loss given default, value of data, and portfolio capital and pricing, on millions of loans
+Card Risk Economics Portfolio	Roll rates, scorecards and approval cutoffs, transaction fraud decisioning, and early-warning models
+Lending Club Early-Default Strategy	Choosing a model by net value, not just AUC, on 1.57M loans
+
+These are personal projects on public datasets. They are not employer work or employer data.
+
+Tools
+
+Python, SQL, XGBoost, scikit-learn, DuckDB, BigQuery, Power BI
+
+Background
+
+MS in Quantitative Economics and Econometrics, University of Georgia.
+
+Connect
+
+[LinkedIn](https://www.linkedin.com/in/adedayo-adediran)
